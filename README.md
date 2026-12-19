@@ -199,8 +199,8 @@ Open the local URL displayed in the terminal (typically `http://localhost:5173` 
 
 ## 8. Short Demonstration
 
-* **Demo Video:** *(Upload your demonstration video to GitHub or add the link here.)*
-
+## 🎥 Demo Video
+[Watch the PlaceTrack Demo Video](https://drive.google.com/file/d/1RBn1x9XbJlDYlPXOq_v5EjPIIGkWzcBa/view?usp=drive_link)
 ---
 
 ## 9. AI Development Experience — How I Used Code0
