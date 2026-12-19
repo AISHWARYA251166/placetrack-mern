@@ -10,7 +10,7 @@
 
 **What it is:** Placement Tracker is a full-stack web application built using the MERN stack (MongoDB, Express.js, React, Node.js) that acts as a personal placement dashboard for students applying to campus and off-campus jobs.
 
-**Why we built it:** During placement season, students often track applications across scattered spreadsheets, chat messages, and separate notes—making it easy to lose track of interview stages, job links, past mistakes, and repeated interview questions. Placement Tracker brings all of that into a single, secure, authenticated workspace where every application, reflection, and interview question is organized per company and saved permanently in MongoDB.
+**Why I built it:** During placement season, students often track applications across scattered spreadsheets, chat messages, and separate notes—making it easy to lose track of interview stages, job links, past mistakes, and repeated interview questions. Placement Tracker brings all of that into a single, secure, authenticated workspace where every application, reflection, and interview question is organized per company and saved permanently in MongoDB.
 
 ---
 
@@ -197,9 +197,8 @@ Open the local URL displayed in the terminal (typically `http://localhost:5173` 
 
 ---
 
-## 8. Screenshots or a Short Demonstration
+## 8. Short Demonstration
 
-* **Application Architecture Diagram:** Shown in Section 4 (`./screenshots/architecture.png`).
 * **Demo Video:** *(Upload your demonstration video to GitHub or add the link here.)*
 
 ---
